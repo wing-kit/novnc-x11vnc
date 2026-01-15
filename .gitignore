@@ -1,0 +1,19 @@
+# VNC password files (sensitive)
+.vnc/passwd
+*.passwd
+
+# Log files
+.vnc/*.log
+*.log
+
+# noVNC directory (should be cloned separately)
+noVNC/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
